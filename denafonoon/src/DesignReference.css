@@ -127,7 +127,7 @@ section[id] { scroll-margin-top: 24px; }
 .customer-card h3 { color: var(--teal); font-weight: 700; margin-bottom: 8px; }
 .customer-card h3, .customer-card p { font-size: 16px; line-height: 1.9; }
 .customer-card p { font-weight: 400; }
-.customers-tagline { font-family: inherit; font-size: 28px; font-weight: 400; padding: 13px 40px; border-radius: 27px; }
+.customers-tagline { font-family: inherit; font-size: 28px; font-weight: 400; padding: 13px 40px; }
 @media (max-width: 900px) {
   .customers-section { padding-top: 48px; }
   .customers-section h2 { font-size: 26px; margin-bottom: 30px; }

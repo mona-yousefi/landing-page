@@ -17,11 +17,23 @@
 }
 
 .customers-section h2 {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  padding-inline: 1.6em;
   font-family: "IRSina", "IranYekan", Tahoma, Arial, sans-serif;
-  margin: 0 0 48px;
+  margin: 0 auto 48px;
   font-size: clamp(24px, 2.65vw, 34px);
   font-weight: 700;
   line-height: 1.6;
+}
+
+.customers-section h2::before {
+  content: "";
+  position: absolute;
+  inset: -0.2em 0 -0.6em;
+  background: url("./assets/customers-heading.svg") center / 100% 100% no-repeat;
+  pointer-events: none;
 }
 
 .customers-intro {
@@ -61,17 +73,34 @@
 .customer-card h3 { margin: 0 0 5px; }
 .customer-card p { margin: 0; }
 .customers-tagline {
+  position: relative;
+  text-wrap: balance;
   font-family: "IRSina", "IranYekan", Tahoma, Arial, sans-serif;
   width: fit-content;
   max-width: 100%;
   margin: 0 auto;
   padding: 13px 40px;
-  border-radius: 27px;
-  background: var(--teal);
+  border-radius: 4px;
+  background: #0097b2;
   color: #fff;
   font-size: clamp(20px, 2.2vw, 28px);
   font-weight: 700;
   line-height: 1.6;
+}
+
+.customers-tagline::before,
+.customers-tagline::after {
+  content: "";
+  position: absolute;
+  inset: -15px auto -15px -11px;
+  width: 28px;
+  background: url("./assets/customers-corner.svg") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+.customers-tagline::after {
+  left: auto;
+  right: -11px;
+  transform: rotate(180deg);
 }
 
 .customers-arrow {
