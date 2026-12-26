@@ -38,13 +38,7 @@
   position: relative;
   min-height: 100vh;
   overflow-x: hidden;
-  background-image:
-    linear-gradient(to right, transparent 50%, #ffffff 50%),
-    linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.25)),
-    url(/marble-tile.svg);
-  background-size: 100% 100%, 100% 100%, 100% auto;
-  background-position: center top;
-  background-repeat: no-repeat, no-repeat, repeat-y;
+  background: url("/بافت.jpg") center top / 100% auto repeat-y;
 }
 
 .landing::before,
