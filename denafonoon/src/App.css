@@ -721,11 +721,22 @@
 }
 
 .about-text h2 {
+  position: relative;
+  width: fit-content;
+  padding-inline: 2.85em 1em;
   margin: 23px 0 43px;
   font-size: clamp(17px, 1.55vw, 20px);
   font-weight: 700;
   line-height: 1.55;
   text-align: right;
+}
+
+.about-text h2::before {
+  content: "";
+  position: absolute;
+  inset: -0.75em 0;
+  background: url("./assets/about-heading.svg") center / 100% 100% no-repeat;
+  pointer-events: none;
 }
 
 .about-text p {
