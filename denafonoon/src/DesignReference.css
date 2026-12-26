@@ -147,7 +147,7 @@ section[id] { scroll-margin-top: 24px; }
   padding: 240px 0 55px;
   font-family: "IranYekanX", Tahoma, sans-serif;
   color: #fff;
-  background: linear-gradient(#0097b247, #0097b247), url('/contact-photo.jpg') center / cover no-repeat;
+  background: url('/contact-photo.jpg') center / cover no-repeat;
 }
 .contact-panels { width: 89%; max-width: 1160px; gap: 24px; }
 .contact-panel { min-height: 0; padding: 35px 26px 24px; background: #008690a8; }
